@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Praktikum Flexbox dan Grid Layout</title>
+<link rel="stylesheet" href="Flexbox.css">
+<link rel="stylesheet" href="GridL.css">
+<link rel="stylesheet" href="web.css">
+<style>
+            .grid-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            background-color: #f0f0f0;
+        }
+
+        .item {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        
+</style>
+</head>
+<body>
+    
+<div class="flex-container">
+<div class="item">Item 1</div>
+<div class="item">Item 2</div>
+<div class="item">Item 3</div>
+<div class="item">Item 4</div>
+
+</div>
+    <div class="grid-container">
+        <div class="item">Item 1</div>
+        <div class="item">Item 2</div>
+        <div class="item">Item 3</div>
+        <div class="item">Item 4</div>
+        <div class="item">Item 5</div>
+        <div class="item">Item 6</div>
+    </div>
+    <p>
+        Flexbox dan Grid Layout itu cara buat ngatur layout di CSS biar rapi. <b>Flexbox</b> lebih cocok buat susunan satu arah aja, bisa baris atau kolom, misalnya buat bikin tombol-tombol sejajar. Sementara <b>Grid Layaout</b> bisa ngatur baris <b>dan</b> kolom sekaligus, jadi pas banget buat layout yang lebih kompleks kayak galeri atau dashboard. Intinya, Flexbox simpel buat yang linear, Grid lebih mantap buat yang butuh struktur dua arah.
+    </p>
+</body>
+</html>

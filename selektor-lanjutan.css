@@ -1,0 +1,33 @@
+/* Selektor atribut untuk menargetkan link dengan atribut 'class' */
+a[class="disabled"] {
+    color: gray;
+    pointer-events: none;
+}
+
+/* Pseudo-class :hover untuk efek pada tombol saat di-hover */
+button:hover {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* Pseudo-class :nth-child untuk memilih item tertentu dalam daftar */
+li:nth-child(2) {
+    color: blue;
+}
+
+/* Pseudo-element ::before untuk menambahkan konten sebelum elemen */
+li::before {
+    content: "• ";
+    color: red;
+}
+/* ini adalah tambahan */
+h4 {
+    color: gray;
+}
+h3 {
+    color: blue;
+}
+footer {
+    text-align: center;
+    background-color: #77f97b ;
+}
